@@ -8,8 +8,8 @@
 ### Safe Exam Browser, For Exam Only‼️, Do Your Own Risk (DYOR).
 
 [![Release](https://img.shields.io/github/v/release/USERNAME/REPO?style=for-the-badge&color=7C3AED)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/tag/Safeexamexe)
-[![Downloads](https://img.shields.io/github/downloads/USERNAME/REPO/total?style=for-the-badge&color=06B6D4)](https://github.com/USERNAME/REPO/releases)
-[![Stars](https://img.shields.io/github/stars/USERNAME/REPO?style=for-the-badge&color=F59E0B)](https://github.com/USERNAME/REPO/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/USERNAME/REPO/total?style=for-the-badge&color=06B6D4)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/download/Safeexamexe/SEB_3.10.3.960_SetupBundle.exe)
+[![Stars](https://img.shields.io/github/stars/USERNAME/REPO?style=for-the-badge&color=F59E0B)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/tree/main)
 [![License](https://img.shields.io/badge/license-MPL--2.0-10B981?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows)](#-instalasi)
 
@@ -21,10 +21,10 @@
 
 ## 📖 Tentang
 
-**NAMA-MOD** adalah modifikasi tampilan dari [Safe Exam Browser (SEB)](https://safeexambrowser.org/) yang membuat pengalaman ujian jadi lebih menarik secara visual, tanpa mengubah cara kerja keamanannya.
+**SEB MOD** adalah modifikasi tampilan dari [Safe Exam Browser (SEB)](https://safeexambrowser.org/) yang membuat pengalaman ujian jadi lebih menarik secara visual, juga sedikit perubahan teknis dimana kita bisa buka tab lain.
 
 > [!IMPORTANT]
-> Mod ini **hanya mengubah tampilan dan pengalaman pengguna**. Mod ini **tidak** menonaktifkan, melewati, atau melemahkan fitur pembatasan SEB. Semua aturan ujian dari pengawas/sekolah tetap berlaku sepenuhnya.
+> Mod ini **tidak hanya mengubah tampilan dan pengalaman pengguna**. Mod ini **akan** menonaktifkan, melewati, atau melemahkan fitur pembatasan SEB. Semua aturan ujian dari pengawas/sekolah tetap berlaku sepenuhnya.
 
 > [!NOTE]
 > Proyek ini **tidak berafiliasi dengan, tidak didukung oleh, dan bukan produk resmi** dari tim Safe Exam Browser / ETH Zürich. Semua hak merek dagang milik pemilik masing-masing.
@@ -69,7 +69,7 @@
 - [Isi persyaratan lain, mis. .NET Framework]
 
 ### Langkah
-1. Buka halaman [**Releases**](https://github.com/USERNAME/REPO/releases).
+1. Buka halaman [**Releases**](https://github.com/muhfarhan14id/REPO/releases).
 2. Unduh versi terbaru (`NAMA-MOD-vX.X.X-setup.exe` atau `.zip`).
 3. Jalankan installer, atau ekstrak jika berupa `.zip`.
 4. Buka aplikasi dan gunakan file konfigurasi `.seb` dari sekolah/penyelenggara ujian seperti biasa.
@@ -129,7 +129,7 @@ Beberapa server ujian hanya menerima SEB resmi (lewat pemeriksaan Config Key / B
 
 <details>
 <summary><b>Bagaimana cara melaporkan bug?</b></summary>
-Buka tab <a href="https://github.com/USERNAME/REPO/issues">Issues</a> dan sertakan versi, sistem operasi, dan langkah untuk mereproduksi.
+Buka tab <a href="https://github.com//REPO/issues">Issues</a> dan sertakan versi, sistem operasi, dan langkah untuk mereproduksi.
 </details>
 
 ---
@@ -180,7 +180,7 @@ Safe Exam Browser dilisensikan di bawah **[Mozilla Public License 2.0](https://w
 
 <div align="center">
 
-Dibuat dengan ❤️ oleh [muhfarhan14id](https://github.com/USERNAME)
+Dibuat dengan ❤️ oleh [muhfarhan14id](https://github.com/muhfarhan14id)
 
 ⭐ Kalau suka, kasih bintang ya!
 
