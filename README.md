@@ -7,13 +7,13 @@
 # ✨ SEB MOD
 ### Safe Exam Browser, For Exam Only‼️, Do Your Own Risk (DYOR).
 
-[![Release](https://img.shields.io/github/v/release/USERNAME/REPO?style=for-the-badge&color=7C3AED)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/tag/Safeexamexe)
+[![Release](https://img.shields.io/github/v/release/muhfarhan14id/Safe-Exam-Browser?style=for-the-badge&color=7C3AED)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/tag/Safeexamexe)
 [![Downloads](https://img.shields.io/github/downloads/USERNAME/REPO/total?style=for-the-badge&color=06B6D4)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/download/Safeexamexe/SEB_3.10.3.960_SetupBundle.exe)
 [![Stars](https://img.shields.io/github/stars/USERNAME/REPO?style=for-the-badge&color=F59E0B)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/tree/main)
 [![License](https://img.shields.io/badge/license-MPL--2.0-10B981?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows)](#-instalasi)
 
-[📥 Download](#-instalasi) • [🎨 Fitur](#-fitur) • [📸 Screenshot](#-screenshot) • [❓ FAQ](#-faq) • [🤝 Kontribusi](#-kontribusi)
+[📥 Download](#-instalasi) • [🎨 Fitur](#-fitur) • [🤝 Kontribusi](#-kontribusi)
 
 </div>
 
@@ -49,15 +49,6 @@
 ## 📸 Screenshot
 
 <div align="center">
-
-| Tampilan Utama | Splash Screen |
-|:---:|:---:|
-| <img src="assets/ss-1.png" width="400"> | <img src="assets/ss-2.png" width="400"> |
-
-| Mode Gelap | Dialog |
-|:---:|:---:|
-| <img src="assets/ss-3.png" width="400"> | <img src="assets/ss-4.png" width="400"> |
-
 </div>
 
 ---
