@@ -7,7 +7,7 @@
 # ✨ SEB MOD
 ### Safe Exam Browser, For Exam Only‼️, Do Your Own Risk (DYOR).
 
-[![Release](https://img.shields.io/github/v/release/USERNAME/REPO?style=for-the-badge&color=7C3AED)](https://github.com/muhfarhan14id/REPO/releases)
+[![Release](https://img.shields.io/github/v/release/USERNAME/REPO?style=for-the-badge&color=7C3AED)](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/tag/Safeexamexe)
 [![Downloads](https://img.shields.io/github/downloads/USERNAME/REPO/total?style=for-the-badge&color=06B6D4)](https://github.com/USERNAME/REPO/releases)
 [![Stars](https://img.shields.io/github/stars/USERNAME/REPO?style=for-the-badge&color=F59E0B)](https://github.com/USERNAME/REPO/stargazers)
 [![License](https://img.shields.io/badge/license-MPL--2.0-10B981?style=for-the-badge)](LICENSE)
