@@ -69,7 +69,7 @@
 - [Isi persyaratan lain, mis. .NET Framework]
 
 ### Langkah
-1. Buka halaman [**Releases**](https://github.com/muhfarhan14id/REPO/releases).
+1. Buka halaman [**Releases**](https://github.com/muhfarhan14id/Safe-Exam-Browser-/releases/tag/Safeexamexe).
 2. Unduh versi terbaru (`NAMA-MOD-vX.X.X-setup.exe` atau `.zip`).
 3. Jalankan installer, atau ekstrak jika berupa `.zip`.
 4. Buka aplikasi dan gunakan file konfigurasi `.seb` dari sekolah/penyelenggara ujian seperti biasa.
@@ -81,7 +81,7 @@
 
 ## 🚀 Cara Pakai
 
-1. Jalankan **NAMA-MOD**.
+1. Jalankan **Safe-Exam**.
 2. Buka tautan ujian (`seb://` / `sebs://`) atau file `.seb` dari pengawas.
 3. Kerjakan ujian seperti biasa.
 
