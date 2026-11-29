@@ -2,9 +2,9 @@
 <div align="center">
 
 <!-- Ganti dengan logo/banner kamu: taruh di folder /assets -->
-<img src="https://pin.it/523ZgBuEJ" alt="safeexamfree" width="100%">
+<img src="https://github.com/muhfarhan14id/Safe-Exam-Browser-/blob/main/269c871a5dae7e9eb5d56cb6f7027f14.jpg" alt="safeexamfree" width="100%">
 
-# ✨ NAMA-MOD
+# ✨ SEB MOD
 ### Safe Exam Browser, For Exam Only‼️, Do Your Own Risk (DYOR).
 
 [![Release](https://img.shields.io/github/v/release/USERNAME/REPO?style=for-the-badge&color=7C3AED)](https://github.com/muhfarhan14id/REPO/releases)
